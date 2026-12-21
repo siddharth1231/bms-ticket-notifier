@@ -1,5 +1,133 @@
 {
   "shows": {
+    "PVPZ|42818|20261221|ELITE": {
+      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+      "time": "11:55 PM",
+      "date": "20261221",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "3"
+    },
+    "PVPZ|42818|20261221|BUDGET": {
+      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+      "time": "11:55 PM",
+      "date": "20261221",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "3"
+    },
+    "PCAN|50052|20261221|PRIME": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "10:55 PM",
+      "date": "20261221",
+      "cat": "PRIME",
+      "price": "270.98",
+      "status": "1"
+    },
+    "PCAN|50052|20261221|CLASSIC": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "10:55 PM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "121.74",
+      "status": "3"
+    },
+    "INPR|71224|20261221|ELITE": {
+      "venue": "INOX: LUXE Phoenix Market City, Velachery",
+      "time": "11:20 PM",
+      "date": "20261221",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "2"
+    },
+    "INPR|71224|20261221|BUDGET": {
+      "venue": "INOX: LUXE Phoenix Market City, Velachery",
+      "time": "11:20 PM",
+      "date": "20261221",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "2"
+    },
+    "PVSR|30801|20261221|ELITE": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "10:30 PM",
+      "date": "20261221",
+      "cat": "ELITE",
+      "price": "270.98",
+      "status": "1"
+    },
+    "PVSR|30801|20261221|PREMIUM": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "10:30 PM",
+      "date": "20261221",
+      "cat": "PREMIUM",
+      "price": "260.00",
+      "status": "3"
+    },
+    "PVSR|30801|20261221|ECONOMY": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "10:30 PM",
+      "date": "20261221",
+      "cat": "ECONOMY",
+      "price": "250.00",
+      "status": "3"
+    },
+    "PVSR|30801|20261221|BUDGET": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "10:30 PM",
+      "date": "20261221",
+      "cat": "BUDGET",
+      "price": "121.74",
+      "status": "3"
+    },
+    "INTO|94473|20261221|CLUB": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "11:45 PM",
+      "date": "20261221",
+      "cat": "CLUB",
+      "price": "270.98",
+      "status": "3"
+    },
+    "INTO|94473|20261221|EXECUTIVE": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "11:45 PM",
+      "date": "20261221",
+      "cat": "EXECUTIVE",
+      "price": "121.74",
+      "status": "0"
+    },
+    "PVES|37804|20261221|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "11:15 PM",
+      "date": "20261221",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "2"
+    },
+    "PVES|37804|20261221|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "11:15 PM",
+      "date": "20261221",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "3"
+    },
+    "PABC|24142|20261221|PRIME": {
+      "venue": "PVR: Aerohub, Chennai",
+      "time": "10:50 PM",
+      "date": "20261221",
+      "cat": "PRIME",
+      "price": "260.98",
+      "status": "3"
+    },
+    "PABC|24142|20261221|CLASSIC": {
+      "venue": "PVR: Aerohub, Chennai",
+      "time": "10:50 PM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "111.74",
+      "status": "0"
+    },
     "PVPZ|42820|20261222|ELITE": {
       "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
       "time": "01:35 PM",
@@ -182,7 +310,7 @@
       "date": "20261222",
       "cat": "ELITE",
       "price": "260.98",
-      "status": "3"
+      "status": "2"
     },
     "INPR|71239|20261222|BUDGET": {
       "venue": "INOX: LUXE Phoenix Market City, Velachery",
@@ -198,7 +326,7 @@
       "date": "20261222",
       "cat": "ELITE",
       "price": "270.98",
-      "status": "3"
+      "status": "2"
     },
     "PVSR|30823|20261222|PREMIUM": {
       "venue": "PVR: Sathyam, Royapettah",
@@ -230,7 +358,7 @@
       "date": "20261222",
       "cat": "ELITE",
       "price": "270.98",
-      "status": "2"
+      "status": "1"
     },
     "PVSR|30824|20261222|PREMIUM": {
       "venue": "PVR: Sathyam, Royapettah",
@@ -270,7 +398,7 @@
       "date": "20261222",
       "cat": "PREMIUM",
       "price": "260.00",
-      "status": "3"
+      "status": "2"
     },
     "PVSR|30825|20261222|ECONOMY": {
       "venue": "PVR: Sathyam, Royapettah",
@@ -294,7 +422,7 @@
       "date": "20261222",
       "cat": "ELITE",
       "price": "270.98",
-      "status": "3"
+      "status": "2"
     },
     "PVSR|30826|20261222|PREMIUM": {
       "venue": "PVR: Sathyam, Royapettah",
@@ -326,7 +454,7 @@
       "date": "20261222",
       "cat": "CLUB",
       "price": "270.98",
-      "status": "3"
+      "status": "2"
     },
     "INTO|94476|20261222|EXECUTIVE": {
       "venue": "INOX: The Marina Mall, OMR",
@@ -342,7 +470,7 @@
       "date": "20261222",
       "cat": "CLUB",
       "price": "270.98",
-      "status": "3"
+      "status": "2"
     },
     "INTO|94477|20261222|EXECUTIVE": {
       "venue": "INOX: The Marina Mall, OMR",
@@ -358,7 +486,7 @@
       "date": "20261222",
       "cat": "CLUB",
       "price": "270.98",
-      "status": "3"
+      "status": "2"
     },
     "INTO|94478|20261222|EXECUTIVE": {
       "venue": "INOX: The Marina Mall, OMR",
@@ -422,7 +550,7 @@
       "date": "20261222",
       "cat": "ELITE",
       "price": "260.98",
-      "status": "2"
+      "status": "1"
     },
     "PVES|37809|20261222|BUDGET": {
       "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
@@ -438,7 +566,7 @@
       "date": "20261222",
       "cat": "ELITE",
       "price": "260.98",
-      "status": "3"
+      "status": "2"
     },
     "PVES|37810|20261222|BUDGET": {
       "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
@@ -454,7 +582,7 @@
       "date": "20261222",
       "cat": "PRIME",
       "price": "260.98",
-      "status": "3"
+      "status": "2"
     },
     "PABC|24143|20261222|CLASSIC": {
       "venue": "PVR: Aerohub, Chennai",
@@ -511,15 +639,527 @@
       "cat": "CLASSIC",
       "price": "111.74",
       "status": "0"
+    },
+    "PVPZ|42825|20261223|ELITE": {
+      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+      "time": "01:35 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "1"
+    },
+    "PVPZ|42825|20261223|BUDGET": {
+      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+      "time": "01:35 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "3"
+    },
+    "PVPZ|42826|20261223|ELITE": {
+      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+      "time": "05:05 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "1"
+    },
+    "PVPZ|42826|20261223|BUDGET": {
+      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+      "time": "05:05 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "3"
+    },
+    "PVPZ|42827|20261223|ELITE": {
+      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+      "time": "08:30 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "1"
+    },
+    "PVPZ|42827|20261223|BUDGET": {
+      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+      "time": "08:30 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "3"
+    },
+    "PVPZ|42828|20261223|ELITE": {
+      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+      "time": "11:55 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "3"
+    },
+    "PVPZ|42828|20261223|BUDGET": {
+      "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+      "time": "11:55 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "3"
+    },
+    "PCAN|50093|20261223|PRIME": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "12:40 PM",
+      "date": "20261223",
+      "cat": "PRIME",
+      "price": "270.98",
+      "status": "1"
+    },
+    "PCAN|50093|20261223|CLASSIC": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "12:40 PM",
+      "date": "20261223",
+      "cat": "CLASSIC",
+      "price": "121.74",
+      "status": "3"
+    },
+    "PCAN|50094|20261223|PRIME": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "04:05 PM",
+      "date": "20261223",
+      "cat": "PRIME",
+      "price": "270.98",
+      "status": "1"
+    },
+    "PCAN|50094|20261223|CLASSIC": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "04:05 PM",
+      "date": "20261223",
+      "cat": "CLASSIC",
+      "price": "121.74",
+      "status": "3"
+    },
+    "PCAN|50095|20261223|PRIME": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "07:30 PM",
+      "date": "20261223",
+      "cat": "PRIME",
+      "price": "270.98",
+      "status": "1"
+    },
+    "PCAN|50095|20261223|CLASSIC": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "07:30 PM",
+      "date": "20261223",
+      "cat": "CLASSIC",
+      "price": "121.74",
+      "status": "3"
+    },
+    "PCAN|50096|20261223|PRIME": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "10:55 PM",
+      "date": "20261223",
+      "cat": "PRIME",
+      "price": "270.98",
+      "status": "2"
+    },
+    "PCAN|50096|20261223|CLASSIC": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "10:55 PM",
+      "date": "20261223",
+      "cat": "CLASSIC",
+      "price": "121.74",
+      "status": "3"
+    },
+    "INPR|71241|20261223|ELITE": {
+      "venue": "INOX: LUXE Phoenix Market City, Velachery",
+      "time": "01:05 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "2"
+    },
+    "INPR|71241|20261223|BUDGET": {
+      "venue": "INOX: LUXE Phoenix Market City, Velachery",
+      "time": "01:05 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "2"
+    },
+    "INPR|71242|20261223|ELITE": {
+      "venue": "INOX: LUXE Phoenix Market City, Velachery",
+      "time": "04:30 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "1"
+    },
+    "INPR|71242|20261223|BUDGET": {
+      "venue": "INOX: LUXE Phoenix Market City, Velachery",
+      "time": "04:30 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "2"
+    },
+    "INPR|71243|20261223|ELITE": {
+      "venue": "INOX: LUXE Phoenix Market City, Velachery",
+      "time": "07:55 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "1"
+    },
+    "INPR|71243|20261223|BUDGET": {
+      "venue": "INOX: LUXE Phoenix Market City, Velachery",
+      "time": "07:55 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "2"
+    },
+    "INPR|71244|20261223|ELITE": {
+      "venue": "INOX: LUXE Phoenix Market City, Velachery",
+      "time": "11:20 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "2"
+    },
+    "INPR|71244|20261223|BUDGET": {
+      "venue": "INOX: LUXE Phoenix Market City, Velachery",
+      "time": "11:20 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "2"
+    },
+    "PVSR|30827|20261223|ELITE": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "12:00 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "270.98",
+      "status": "1"
+    },
+    "PVSR|30827|20261223|PREMIUM": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "12:00 PM",
+      "date": "20261223",
+      "cat": "PREMIUM",
+      "price": "260.00",
+      "status": "3"
+    },
+    "PVSR|30827|20261223|ECONOMY": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "12:00 PM",
+      "date": "20261223",
+      "cat": "ECONOMY",
+      "price": "250.00",
+      "status": "3"
+    },
+    "PVSR|30827|20261223|BUDGET": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "12:00 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "121.74",
+      "status": "3"
+    },
+    "PVSR|30828|20261223|ELITE": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "03:30 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "270.98",
+      "status": "1"
+    },
+    "PVSR|30828|20261223|PREMIUM": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "03:30 PM",
+      "date": "20261223",
+      "cat": "PREMIUM",
+      "price": "260.00",
+      "status": "2"
+    },
+    "PVSR|30828|20261223|ECONOMY": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "03:30 PM",
+      "date": "20261223",
+      "cat": "ECONOMY",
+      "price": "250.00",
+      "status": "3"
+    },
+    "PVSR|30828|20261223|BUDGET": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "03:30 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "121.74",
+      "status": "3"
+    },
+    "PVSR|30829|20261223|ELITE": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "07:00 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "270.98",
+      "status": "1"
+    },
+    "PVSR|30829|20261223|PREMIUM": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "07:00 PM",
+      "date": "20261223",
+      "cat": "PREMIUM",
+      "price": "260.00",
+      "status": "1"
+    },
+    "PVSR|30829|20261223|ECONOMY": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "07:00 PM",
+      "date": "20261223",
+      "cat": "ECONOMY",
+      "price": "250.00",
+      "status": "3"
+    },
+    "PVSR|30829|20261223|BUDGET": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "07:00 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "121.74",
+      "status": "3"
+    },
+    "PVSR|30830|20261223|ELITE": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "10:30 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "270.98",
+      "status": "2"
+    },
+    "PVSR|30830|20261223|PREMIUM": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "10:30 PM",
+      "date": "20261223",
+      "cat": "PREMIUM",
+      "price": "260.00",
+      "status": "3"
+    },
+    "PVSR|30830|20261223|ECONOMY": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "10:30 PM",
+      "date": "20261223",
+      "cat": "ECONOMY",
+      "price": "250.00",
+      "status": "3"
+    },
+    "PVSR|30830|20261223|BUDGET": {
+      "venue": "PVR: Sathyam, Royapettah",
+      "time": "10:30 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "121.74",
+      "status": "3"
+    },
+    "INTO|94482|20261223|CLUB": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "01:30 PM",
+      "date": "20261223",
+      "cat": "CLUB",
+      "price": "270.98",
+      "status": "2"
+    },
+    "INTO|94482|20261223|EXECUTIVE": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "01:30 PM",
+      "date": "20261223",
+      "cat": "EXECUTIVE",
+      "price": "121.74",
+      "status": "0"
+    },
+    "INTO|94483|20261223|CLUB": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "04:55 PM",
+      "date": "20261223",
+      "cat": "CLUB",
+      "price": "270.98",
+      "status": "2"
+    },
+    "INTO|94483|20261223|EXECUTIVE": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "04:55 PM",
+      "date": "20261223",
+      "cat": "EXECUTIVE",
+      "price": "121.74",
+      "status": "0"
+    },
+    "INTO|94484|20261223|CLUB": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "08:20 PM",
+      "date": "20261223",
+      "cat": "CLUB",
+      "price": "270.98",
+      "status": "2"
+    },
+    "INTO|94484|20261223|EXECUTIVE": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "08:20 PM",
+      "date": "20261223",
+      "cat": "EXECUTIVE",
+      "price": "121.74",
+      "status": "0"
+    },
+    "INTO|94485|20261223|CLUB": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "11:45 PM",
+      "date": "20261223",
+      "cat": "CLUB",
+      "price": "270.98",
+      "status": "3"
+    },
+    "INTO|94485|20261223|EXECUTIVE": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "11:45 PM",
+      "date": "20261223",
+      "cat": "EXECUTIVE",
+      "price": "121.74",
+      "status": "0"
+    },
+    "PVES|37813|20261223|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "01:00 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "1"
+    },
+    "PVES|37813|20261223|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "01:00 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "3"
+    },
+    "PVES|37814|20261223|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "04:25 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "1"
+    },
+    "PVES|37814|20261223|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "04:25 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "3"
+    },
+    "PVES|37815|20261223|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "07:50 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "1"
+    },
+    "PVES|37815|20261223|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "07:50 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "3"
+    },
+    "PVES|37816|20261223|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "11:15 PM",
+      "date": "20261223",
+      "cat": "ELITE",
+      "price": "260.98",
+      "status": "2"
+    },
+    "PVES|37816|20261223|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "11:15 PM",
+      "date": "20261223",
+      "cat": "BUDGET",
+      "price": "111.74",
+      "status": "3"
+    },
+    "PABC|24147|20261223|PRIME": {
+      "venue": "PVR: Aerohub, Chennai",
+      "time": "12:50 PM",
+      "date": "20261223",
+      "cat": "PRIME",
+      "price": "260.98",
+      "status": "3"
+    },
+    "PABC|24147|20261223|CLASSIC": {
+      "venue": "PVR: Aerohub, Chennai",
+      "time": "12:50 PM",
+      "date": "20261223",
+      "cat": "CLASSIC",
+      "price": "111.74",
+      "status": "0"
+    },
+    "PABC|24148|20261223|PRIME": {
+      "venue": "PVR: Aerohub, Chennai",
+      "time": "04:10 PM",
+      "date": "20261223",
+      "cat": "PRIME",
+      "price": "260.98",
+      "status": "2"
+    },
+    "PABC|24148|20261223|CLASSIC": {
+      "venue": "PVR: Aerohub, Chennai",
+      "time": "04:10 PM",
+      "date": "20261223",
+      "cat": "CLASSIC",
+      "price": "111.74",
+      "status": "0"
+    },
+    "PABC|24149|20261223|PRIME": {
+      "venue": "PVR: Aerohub, Chennai",
+      "time": "07:30 PM",
+      "date": "20261223",
+      "cat": "PRIME",
+      "price": "260.98",
+      "status": "2"
+    },
+    "PABC|24149|20261223|CLASSIC": {
+      "venue": "PVR: Aerohub, Chennai",
+      "time": "07:30 PM",
+      "date": "20261223",
+      "cat": "CLASSIC",
+      "price": "111.74",
+      "status": "0"
+    },
+    "PABC|24150|20261223|PRIME": {
+      "venue": "PVR: Aerohub, Chennai",
+      "time": "10:50 PM",
+      "date": "20261223",
+      "cat": "PRIME",
+      "price": "260.98",
+      "status": "3"
+    },
+    "PABC|24150|20261223|CLASSIC": {
+      "venue": "PVR: Aerohub, Chennai",
+      "time": "10:50 PM",
+      "date": "20261223",
+      "cat": "CLASSIC",
+      "price": "111.74",
+      "status": "0"
     }
   },
   "dates": {
-    "20261220": "AVAILABLE",
     "20261221": "AVAILABLE",
-    "20261222": "BOOKABLE",
-    "20261223": "AVAILABLE",
+    "20261222": "AVAILABLE",
+    "20261223": "BOOKABLE",
     "20261224": "NOT_OPEN",
     "20261225": "NOT_OPEN",
-    "20261226": "NOT_OPEN"
+    "20261226": "NOT_OPEN",
+    "20261227": "NOT_OPEN"
   }
 }
